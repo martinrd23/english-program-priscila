@@ -1,0 +1,258 @@
+<!DOCTYPE html><html lang="es"><head><meta charset="utf-8"/><meta content="width=device-width,initial-scale=1" name="viewport"/><title>Road to A2 · Priscila Díaz · English with Mr. Rengifo</title><style>
+@import url('https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800;900&family=Patrick+Hand&display=swap');
+
+:root{
+  --navy:#17324D;
+  --navy2:#0D2F52;
+  --blue:#2E8FB8;
+  --sky:#EAF6FD;
+  --mint:#EAF7F2;
+  --yellow:#FFD75E;
+  --yellow2:#FFF4C7;
+  --cream:#FFFDF8;
+  --white:#FFFFFF;
+  --pink:#FFF1F4;
+  --purple:#8E73C9;
+  --green:#2F8B69;
+  --red:#B54D59;
+  --text:#17324D;
+  --muted:#667D90;
+  --line:#D7E3EB;
+  --shadow:0 12px 28px rgba(23,50,77,.10);
+}
+
+*{box-sizing:border-box;scroll-behavior:smooth}
+body{margin:0;background:#F5F2EC;color:var(--text);font-family:'Nunito',Arial,sans-serif}
+a{text-decoration:none;color:inherit}
+button{font:inherit}
+
+.topbar{
+  position:sticky;top:0;z-index:50;
+  background:linear-gradient(90deg,var(--navy2),#1B5D8C);
+  color:#fff;box-shadow:0 4px 16px rgba(0,0,0,.12)
+}
+.topbar .inner{
+  max-width:1180px;margin:auto;padding:12px 20px;
+  display:flex;justify-content:space-between;align-items:center;gap:16px
+}
+.brand{font-weight:900}
+.brand small{display:block;font-size:11px;color:#D6E8F4;margin-top:2px}
+.nav{display:flex;gap:7px;flex-wrap:wrap}
+.nav a{
+  color:#fff;font-size:11px;font-weight:800;padding:8px 10px;
+  border-radius:999px;background:rgba(255,255,255,.10)
+}
+.nav a:hover{background:rgba(255,255,255,.18)}
+
+.progress-shell{position:sticky;top:63px;z-index:45;height:7px;background:#DCE6EC}
+.progress{height:100%;width:0;background:linear-gradient(90deg,#42A89D,var(--yellow));transition:.18s}
+
+section[id]{scroll-margin-top:96px}
+.wrap{max-width:1180px;margin:auto;padding:0 20px}
+
+.hero{
+  padding:62px 0 48px;
+  background:linear-gradient(135deg,var(--cream) 72%,var(--sky) 72%);
+  border-bottom:1px solid var(--line)
+}
+.hero-grid{display:grid;grid-template-columns:1.2fr .8fr;gap:34px;align-items:center}
+.eyebrow{font-size:12px;font-weight:900;letter-spacing:.12em;text-transform:uppercase;color:var(--blue)}
+.hero h1{font-size:58px;line-height:.94;letter-spacing:-2px;margin:10px 0 14px}
+.hero h1 em{font-family:'Patrick Hand';font-style:normal;font-weight:400;background:linear-gradient(transparent 72%,var(--yellow) 72%)}
+.hero p{font-size:17px;font-weight:700;color:#35536B;line-height:1.65;max-width:760px}
+.hero-note{
+  background:var(--yellow);padding:25px;border-radius:22px;
+  font-family:'Patrick Hand';font-size:28px;line-height:1.08;
+  text-align:center;box-shadow:var(--shadow)
+}
+
+section{padding:42px 0}
+.white{background:#fff}
+.sky{background:var(--sky)}
+.mint{background:var(--mint)}
+.section-title{font-size:31px;margin:0 0 6px}
+.underline{width:90px;height:6px;border-radius:99px;background:var(--yellow);margin-bottom:16px}
+.lead{color:var(--muted);font-weight:700;line-height:1.65;max-width:960px}
+
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.grid5{display:grid;grid-template-columns:repeat(5,1fr);gap:12px}
+
+.card{
+  background:#fff;border:1px solid var(--line);border-radius:18px;
+  padding:18px;box-shadow:0 6px 16px rgba(23,50,77,.05)
+}
+.card h3{margin:0 0 8px;font-size:18px}
+.card p{margin:0;font-size:13px;line-height:1.55}
+
+.need-card{
+  border-top:7px solid var(--blue);
+}
+.need-card:nth-child(2){border-top-color:var(--purple)}
+.need-card:nth-child(3){border-top-color:var(--green)}
+.need-card:nth-child(4){border-top-color:#D9A61F}
+.need-card:nth-child(5){border-top-color:#9A5262}
+
+.level-strip{
+  display:flex;flex-wrap:wrap;gap:8px;margin:16px 0 0
+}
+.level-chip{
+  border-radius:999px;padding:7px 11px;font-size:12px;font-weight:900;
+  background:#fff;border:1px solid var(--line)
+}
+
+.level-card{
+  background:#fff;border:1px solid var(--line);border-radius:18px;
+  overflow:hidden;box-shadow:0 6px 16px rgba(23,50,77,.05)
+}
+.level-head{
+  padding:14px 16px;color:#fff;
+  background:linear-gradient(90deg,var(--navy),#2E6F9F)
+}
+.level-head .level{
+  display:inline-block;background:rgba(255,255,255,.16);
+  border-radius:999px;padding:5px 9px;font-size:11px;font-weight:900
+}
+.level-head h3{margin:8px 0 0;font-size:21px}
+.level-body{padding:15px}
+.level-body h4{margin:12px 0 6px;font-size:13px;color:var(--blue)}
+.level-body ul{margin:0;padding-left:18px}
+.level-body li{margin:5px 0;font-size:12.5px;line-height:1.45}
+
+.outcome{
+  background:var(--yellow2);border:1px solid #ECD373;
+  border-radius:13px;padding:11px;margin-top:12px;font-size:12px;font-weight:800;line-height:1.5
+}
+
+.callout{
+  background:var(--yellow2);border:1px solid #ECD373;
+  border-radius:18px;padding:18px;margin-top:16px
+}
+.callout h3{margin:0 0 6px}
+
+.matrix-wrap{overflow:auto;border:1px solid var(--line);border-radius:18px;background:#fff}
+.matrix{width:100%;border-collapse:collapse;min-width:980px}
+.matrix th,.matrix td{border:1px solid var(--line);padding:11px;vertical-align:top;font-size:11.5px;line-height:1.45}
+.matrix th{background:var(--navy);color:#fff;font-size:12px}
+.matrix td:first-child{font-weight:900;background:#F7FAFC;width:150px}
+.matrix strong{color:var(--navy)}
+
+.teacher-note{
+  background:linear-gradient(135deg,var(--mint),var(--sky));
+  border:1px solid var(--line);border-radius:18px;padding:18px
+}
+.teacher-note h3{margin:0 0 8px}
+
+.footer{background:var(--navy);color:#fff;text-align:center;padding:30px 20px}
+.footer strong{font-family:'Patrick Hand';font-size:31px}
+
+@media(max-width:1000px){
+  .grid5,.grid3,.grid2,.hero-grid{grid-template-columns:1fr}
+  .nav{display:none}
+  .hero h1{font-size:46px}
+}
+
+
+.nav{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:thin}.nav a{white-space:nowrap}
+.hero-note{transform:rotate(-2deg)}
+.hero h1{font-size:clamp(48px,6vw,75px);line-height:1.03}
+.hero h1 em{display:inline-block}.hero p{font-size:16px}
+.stat-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-top:18px}
+.stat{background:white;border:1px solid var(--line);border-radius:17px;padding:19px}
+.stat strong{display:block;font-size:27px;font-weight:900}.stat span{font-size:12px;color:var(--muted);font-weight:800}
+.module-label{display:inline-block;background:var(--yellow2);border:1px solid #ECD373;padding:7px 14px;border-radius:99px;font-size:12px;font-weight:900;margin-bottom:14px}
+.module-panel{margin-top:18px}.module-intro{margin-bottom:18px}
+.session-grid{display:grid;grid-template-columns:minmax(0,1fr);gap:14px}
+.session-card{background:white;border:1px solid var(--line);border-radius:18px;overflow:hidden;box-shadow:0 6px 16px rgba(23,50,77,.05)}
+.session-card summary{cursor:pointer;list-style:none;padding:17px 18px;display:flex;align-items:center;gap:12px;font-weight:900}
+.session-card summary::-webkit-details-marker{display:none}
+.session-card summary:after{content:'+';margin-left:auto;font-size:25px;color:var(--blue)}
+.session-card[open] summary:after{content:'−'}
+.session-card[open]{border-color:#94C6DA}
+.session-card summary:hover{background:#F6FAFD}
+.session-id{background:var(--sky);color:var(--navy2);padding:8px 10px;border-radius:10px;font-size:12px;flex-shrink:0}
+.session-detail{padding:0 18px 19px;font-size:13px;line-height:1.6}
+.session-detail p{margin:9px 0}.session-detail b{color:var(--blue)}
+.session-goal{background:var(--yellow2);border:1px solid #ECD373;border-radius:12px;padding:10px;font-weight:800}
+.small-cards{display:grid;grid-template-columns:repeat(3,1fr);gap:13px}
+.week-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:13px}
+.week{background:white;border:1px solid var(--line);border-radius:16px;padding:16px}
+.week small{color:var(--blue);font-weight:900}.week h3{font-size:16px;margin:7px 0}.week p{font-size:12px;margin:0;line-height:1.5}
+.price-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:16px;margin-top:16px}
+.price-box{border:1px solid var(--line);background:white;border-radius:18px;padding:24px}
+.price-box.featured{background:var(--navy);color:white;border-color:var(--navy)}
+.price-box strong{display:block;font-size:48px;margin:8px 0 4px;line-height:1.1}
+.price-box h3{margin:0}.price-box p{font-size:13px;line-height:1.7;margin:0}
+.link-button{display:inline-block;background:var(--yellow);padding:11px 20px;border-radius:999px;font-weight:900;font-size:13px;margin-top:16px}
+@media(max-width:900px){.small-cards,.week-grid,.price-grid,.stat-grid{grid-template-columns:repeat(2,1fr)}.topbar .inner{align-items:flex-start;flex-direction:column}.nav{width:100%}}
+@media(max-width:580px){.small-cards,.week-grid,.price-grid,.stat-grid{grid-template-columns:1fr}.hero-grid{grid-template-columns:1fr}.hero{padding:35px 0}.hero h1{font-size:49px}.topbar .inner{padding:10px 15px}.wrap{padding:0 16px}section{padding:32px 0}}
+
+/* Module switcher: layout from earlier proposal, in the original brand identity */
+.module-selectors{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin:28px 0 25px}
+.module-choice{display:flex;align-items:center;text-align:left;gap:18px;width:100%;padding:20px 22px;border-radius:20px;border:2px solid var(--line);background:#fff;color:var(--navy);font:inherit;cursor:pointer;transition:box-shadow .18s,transform .18s,border-color .18s,background .18s}
+.module-choice:hover{transform:translateY(-2px);box-shadow:0 8px 24px rgba(23,50,77,.10);border-color:#83bace}
+.module-choice.selected{background:var(--navy);color:white;border-color:var(--navy)}
+.module-choice-number{display:grid;place-items:center;flex-shrink:0;width:53px;height:53px;border-radius:14px;background:var(--sky);font-weight:900;font-size:21px;color:var(--navy)}
+.module-choice.selected .module-choice-number{background:var(--yellow2)}
+.module-choice-content{display:flex;flex-direction:column;gap:4px;min-width:0}
+.module-choice-level{font-size:11px;font-weight:900;letter-spacing:.10em;color:var(--blue);line-height:1.3}
+.module-choice.selected .module-choice-level{color:#c5e7f6}
+.module-choice-title{font-size:23px;font-weight:900;line-height:1.2}
+.module-choice-desc{font-size:13px;opacity:.82;line-height:1.35}
+.module-switch-panel{animation:moduleReveal .24s ease}
+.module-switch-panel[hidden]{display:none!important}
+.module-switch-panel .module-intro{padding:18px 22px;border-radius:16px;background:var(--sky);border-left:4px solid var(--blue);margin-bottom:20px}
+@keyframes moduleReveal{from{opacity:.3;transform:translateY(6px)}to{opacity:1;transform:translateY(0)}}
+@media(max-width:650px){.module-selectors{grid-template-columns:1fr;gap:10px}.module-choice{padding:16px}.module-choice-title{font-size:20px}}
+@media(prefers-reduced-motion:reduce){.module-choice,.module-switch-panel{transition:none;animation:none}}
+
+/* Requested refinements */
+.module-switch-panel .module-intro{width:100%;max-width:none;display:block;box-sizing:border-box}
+.payment-panel{margin-top:26px;background:white;border:1px solid var(--line);border-radius:20px;padding:23px 26px;box-shadow:0 6px 16px rgba(23,50,77,.04)}
+.payment-panel h3{margin:0 0 6px;font-size:21px}
+.payment-panel p{margin:0 0 18px;color:var(--muted);font-weight:700;line-height:1.6}
+.payment-items{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+.payment-item{background:#F6FAFC;border:1px solid var(--line);border-radius:15px;padding:18px;min-width:0}
+.payment-item small{display:block;color:var(--blue);font-weight:900;font-size:12px;margin-bottom:7px}
+.payment-item strong{display:block;font-size:20px;letter-spacing:.025em;overflow-wrap:anywhere}
+.payment-copy{background:var(--yellow2);border:1px solid #ECD373;color:var(--navy);border-radius:999px;padding:8px 14px;margin-top:13px;cursor:pointer;font-size:12px;font-weight:900}
+.payment-copy:hover{background:var(--yellow)}
+@media(max-width:700px){.payment-items{grid-template-columns:1fr}.payment-panel{padding:20px}.payment-item strong{font-size:18px}}
+
+/* Astrid-specific refinements */
+.plan-switcher{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin:22px 0}.plan-choice{display:flex;align-items:center;gap:15px;text-align:left;width:100%;border-radius:19px;padding:19px;border:2px solid var(--line);background:#fff;color:var(--navy);font:inherit;cursor:pointer}.plan-choice.selected{background:var(--navy);border-color:var(--navy);color:#fff}.plan-choice .num{display:grid;place-items:center;flex-shrink:0;width:48px;height:48px;border-radius:12px;background:var(--yellow2);color:var(--navy);font-weight:900}.plan-choice strong{display:block;font-size:21px}.plan-choice small{display:block;opacity:.82;line-height:1.45}.plan-panel[hidden]{display:none!important}.plan-panel{animation:moduleReveal .24s ease}.block-intro{background:var(--sky);padding:19px;border-radius:16px;border-left:5px solid var(--blue);margin:22px 0 14px}.block-intro h3{margin:0 0 6px}.block-intro p{margin:0;font-size:13px;line-height:1.6}.plan-choice:hover{border-color:var(--blue)}.featured-tag{display:inline-block;background:var(--yellow);color:var(--navy);padding:5px 9px;border-radius:999px;font-size:11px;font-weight:900;margin-top:8px}.info-row{display:flex;justify-content:space-between;gap:15px;border-top:1px solid var(--line);padding:10px 0;font-size:13px}.info-row strong{font-size:14px}.price-box.featured .info-row{border-color:#44617c}.price-box.featured .info-row strong{color:#fff}.hero h1{max-width:780px}.check-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}@media(max-width:650px){.plan-switcher,.check-grid{grid-template-columns:1fr}.plan-choice{padding:14px}.plan-choice strong{font-size:18px}}
+/* Contacto (misma identidad visual del recurso de referencia) */
+.cta{background:linear-gradient(135deg,var(--mint),var(--sky));border:1px solid var(--line);border-radius:22px;padding:26px;text-align:center}
+.cta h2{font-size:32px;margin:0 0 8px}
+.cta p{max-width:760px;margin:0 auto 16px;color:#45617A;line-height:1.6;font-weight:700}
+.hero-actions{display:flex;gap:10px;flex-wrap:wrap;margin-top:18px}
+.btn{display:inline-block;border-radius:999px;padding:11px 16px;font-weight:900;font-size:13px}
+.btn.primary{background:var(--navy);color:#fff}
+
+.plan-switcher,.price-grid{grid-template-columns:repeat(3,minmax(0,1fr))}.nav{display:flex}.price-box strong{font-size:42px}.price-box .info-row strong{font-size:14px}.session-detail p{font-size:14px}.skillbar{display:flex;height:12px;border-radius:12px;overflow:hidden;margin:16px 0}.skillbar span{height:100%}.hero-note{transform:rotate(-2deg)}@media(max-width:850px){.plan-switcher,.price-grid{grid-template-columns:1fr}.progress-shell{top:105px}.topbar .inner{gap:6px}section[id]{scroll-margin-top:125px}}@media print{.topbar,.progress-shell,.hero-actions,.link-button,.plan-switcher{display:none!important}.plan-panel[hidden]{display:block!important}.hero{padding:20px 0}.card,.session-card,.price-box{break-inside:avoid}.price-box.featured{background:white;color:var(--navy)}.price-box.featured .info-row strong{color:var(--navy)}}
+/* Ajustes puntuales de la propuesta */
+#ruta .level-card{display:flex;flex-direction:column}
+#ruta .level-body{display:flex;flex-direction:column;flex:1}
+#ruta .level-body>p{flex:1}
+#ruta .level-body .outcome{text-align:center}
+#ruta .level-body .link-button{align-self:center;text-align:center}
+#sesiones .plan-choice>span:nth-child(2){min-width:0;flex:1}
+#sesiones .plan-choice .featured-tag{display:table;max-width:100%;white-space:normal;text-align:center;margin-top:8px}
+#inversion .price-box{display:flex;flex-direction:column}
+#inversion .price-box>.link-button{display:block;align-self:center;text-align:center;margin-top:auto;max-width:100%}
+#inversion .price-box>.info-row:last-of-type{margin-bottom:16px}
+#selection{max-width:560px;margin:14px auto 0;padding:12px 16px;text-align:left}
+#selection h3{margin:0 0 5px}
+#selection #chosenText{margin:0 0 8px;line-height:1.4}
+#selection .payment-copy{margin-top:0}
+#selection #copyStatus{margin:7px 0 0;font-size:13px}
+#selection #copyStatus:empty{display:none}
+#selection #manualCopy:not([hidden]){margin-top:8px;min-height:60px}
+</style></head><body><nav class="topbar"><div class="inner"><div class="brand">English with Mr. Rengifo<small>Road to A2 · General English</small></div><div class="nav"><a href="#inicio">Inicio</a><a href="#punto">Tu punto de partida</a><a href="#ruta">Tu ruta</a><a href="#sesiones">Tus sesiones</a><a href="#experiencia">Cómo aprenderás</a><a href="#evaluaciones">Tu progreso</a><a href="#inversion">Inversión</a><a href="#contacto">Contacto</a></div></div></nav><div class="progress-shell"><div class="progress" id="scrollProgress"></div></div><header class="hero" id="inicio"><div class="wrap hero-grid"><div><div class="eyebrow">A personalized English journey · Prepared for Priscila Díaz</div><h1>Road to <em>A2</em></h1><p><b>Build your English. Find your voice. Speak with confidence.</b></p><p>Priscila, este programa está diseñado para aprender inglés desde sus fundamentos, aprovechar lo que ya conoces y avanzar hacia una comunicación más natural y segura en situaciones cotidianas.</p><div class="level-strip"><span class="level-chip">Grammar</span><span class="level-chip">Vocabulary</span><span class="level-chip">Listening</span><span class="level-chip">Speaking</span></div><a class="link-button" href="#ruta">Descubre tu ruta ↓</a></div><div class="hero-note">One step at a time.<br/>One conversation at a time.<br/><b>Learn. Listen. Speak.</b></div></div></header>
+<section class="white" id="punto"><div class="wrap"><h2 class="section-title">🌱 Tu punto de partida</h2><div class="underline"></div><p class="lead">Tu evaluación inicial muestra una base gramatical A1. Comenzaremos con una revisión práctica de lo que ya reconoces y luego integraremos los contenidos que necesitas desarrollar para acercarte al nivel A2.</p><div class="level-strip" style="margin-bottom:16px"><span class="level-chip">Punto de partida: A1 · Beginner</span><span class="level-chip" style="background:var(--yellow2);border-color:#ECD373">Meta: A2 · Elementary</span></div><div class="grid3"><div class="card"><h3>Build your English</h3><p>Reforzar estructuras como verb to be, Present Simple, preguntas básicas, artículos y posesivos.</p></div><div class="card"><h3>Understand more</h3><p>Ampliar tu vocabulario cotidiano y trabajar tiempos verbales, comparaciones, cantidades y expresiones funcionales.</p></div><div class="card"><h3>Speak with confidence</h3><p>Escuchar diálogos y utilizar lo aprendido en conversaciones, preguntas, respuestas y situaciones reales.</p></div></div><div class="callout"><h3>Tu ruta, a tu ritmo</h3><p>Los resultados iniciales orientan el programa, pero no certifican un nivel completo. En la primera sesión observaremos también tus habilidades de listening y speaking para ajustar la ruta.</p></div></div></section>
+<section class="sky" id="ruta"><div class="wrap"><h2 class="section-title">🧭 Tu ruta de aprendizaje</h2><div class="underline"></div><p class="lead">Tres alternativas de 75 minutos por sesión con los mismos pilares: Grammar, Vocabulary, Listening y Speaking. La comunicación oral será la prioridad y el énfasis se ajustará según tu progreso.</p><div class="grid3"><div class="level-card"><div class="level-head"><span class="level">PLAN 01</span><h3>English Foundations</h3></div><div class="level-body"><h4>6 sesiones · 75 minutos · 3 semanas*</h4><p>Refuerza tus conocimientos básicos e incorpora las estructuras esenciales del A2 para comunicarte en situaciones cotidianas.</p><div class="outcome">S/ 250 · 7 h 30 min cronológicas</div><a class="link-button" href="#sesiones" onclick="selectPlan('essential')">Explorar este plan ↓</a></div></div><div class="level-card"><div class="level-head"><span class="level">PLAN 02 · RECOMENDADO</span><h3>Road to A2</h3></div><div class="level-body"><h4>8 sesiones · 75 minutos · 4 semanas*</h4><p>Avanza de forma progresiva hacia A2, con más tiempo para practicar estructuras nuevas y comunicarte con confianza.</p><div class="outcome">S/ 300 · 10 h cronológicas</div><a class="link-button" href="#sesiones" onclick="selectPlan('intensive')">Explorar este plan ↓</a></div></div><div class="level-card"><div class="level-head"><span class="level">PLAN 03</span><h3>English for Real Life</h3></div><div class="level-body"><h4>10 sesiones · 75 minutos · 5 semanas*</h4><p>Explora una mayor variedad de contenidos A2, practica con más profundidad y gana autonomía en situaciones de la vida real.</p><div class="outcome">S/ 350 · 12 h 30 min cronológicas</div><a class="link-button" href="#sesiones" onclick="selectPlan('continuous')">Explorar este plan ↓</a></div></div></div><p class="lead">* Frecuencia referencial: Dos sesiones semanales. Cada plan añade dos sesiones y 2 horas y 30 minutos de práctica respecto al anterior.</p></div></section>
+<section class="white" id="sesiones"><div class="wrap"><span class="module-label">TU PROGRAMA, SESIÓN A SESIÓN</span><h2 class="section-title">Lo que practicarás</h2><div class="underline"></div><p class="lead">Selecciona una alternativa y abre cada sesión para conocer los contenidos, las actividades y los retos comunicativos.</p><div aria-label="Elegir plan" class="plan-switcher" role="group"><button aria-pressed="false" class="plan-choice" id="choice-essential" onclick="selectPlan('essential')" type="button"><span class="num">01</span><span><strong>English Foundations</strong><small>6 sesiones · 75 min · S/ 250</small></span></button><button aria-pressed="true" class="plan-choice selected" id="choice-intensive" onclick="selectPlan('intensive')" type="button"><span class="num">02</span><span><strong>Road to A2</strong><small>8 sesiones · 75 min · S/ 300</small></span></button><button aria-pressed="false" class="plan-choice" id="choice-continuous" onclick="selectPlan('continuous')" type="button"><span class="num">03</span><span><strong>English for Real Life</strong><small>10 sesiones · 75 min · S/ 350</small><span class="featured-tag">RUTA MÁS COMPLETA</span></span></button></div><div class="plan-panel" id="panel-essential" hidden><p class="lead module-intro">Refuerza tus conocimientos básicos e incorpora las estructuras esenciales del A2 para comunicarte en situaciones cotidianas.</p><div class="block-intro"><h3>BLOCK 01 · Build your foundations</h3><p>Sesiones 1–2</p></div><div class="session-grid"><details class="session-card"><summary><span class="session-id">01</span><span>All About Me</span></summary><div class="session-detail"><p><b>Grammar</b><br/>Verb to be: affirmative, negative and questions; subject pronouns; a/an; possessive adjectives.</p><p><b>Vocabulary</b><br/>Personal information, jobs, countries, nationalities and family.</p><p><b>Listening &amp; pronunciation</b><br/>Escucha presentaciones breves e identifica nombres, procedencia y ocupaciones.</p><p><b>Speaking challenge</b><br/>Preséntate, formula preguntas personales y comparte información sobre tu familia.</p><div class="session-goal">🎯 Meta: Mantener un primer intercambio de información personal.</div><div class="outcome">⭐ BASELINE · Observación inicial de listening y speaking.</div></div></details><details class="session-card"><summary><span class="session-id">02</span><span>My Everyday Life</span></summary><div class="session-detail"><p><b>Grammar</b><br/>Present Simple; do/does; third-person -s; negatives; frequency adverbs.</p><p><b>Vocabulary</b><br/>Daily routines, time, hobbies and free-time activities.</p><p><b>Listening &amp; pronunciation</b><br/>Identifica horarios y hábitos en conversaciones sobre la vida diaria.</p><p><b>Speaking challenge</b><br/>Describe tu rutina y pregunta por las actividades y preferencias de otra persona.</p><div class="session-goal">🎯 Meta: Hablar de hábitos y formular preguntas cotidianas.</div></div></details></div><div class="block-intro"><h3>BLOCK 02 · Connect with everyday English</h3><p>Sesiones 3–4</p></div><div class="session-grid"><details class="session-card"><summary><span class="session-id">03</span><span>Life Around Me</span></summary><div class="session-detail"><p><b>Grammar</b><br/>There is/are; prepositions of place; Present Continuous; Present Simple vs. Present Continuous.</p><p><b>Vocabulary</b><br/>Home, places in town, clothes and everyday actions.</p><p><b>Listening &amp; pronunciation</b><br/>Identifica lugares, acciones y detalles en descripciones breves.</p><p><b>Speaking challenge</b><br/>Describe un espacio y explica qué está haciendo cada persona.</p><div class="session-goal">🎯 Meta: Describir lugares y situaciones actuales.</div></div></details><details class="session-card"><summary><span class="session-id">04</span><span>Food and Shopping</span></summary><div class="session-detail"><p><b>Grammar</b><br/>Countable/uncountable nouns; some/any; much/many; a lot of; basic comparatives.</p><p><b>Vocabulary</b><br/>Food, clothes, prices and preferences.</p><p><b>Listening &amp; pronunciation</b><br/>Identifica cantidades, precios y diferencias entre productos.</p><p><b>Speaking challenge</b><br/>Simula una compra, pide comida y compara alternativas sencillas.</p><div class="session-goal">🎯 Meta: Comprar y expresar preferencias en situaciones cotidianas.</div></div></details></div><div class="block-intro"><h3>BLOCK 03 · Put your English into practice</h3><p>Sesiones 5–6</p></div><div class="session-grid"><details class="session-card"><summary><span class="session-id">05</span><span>Talking About the Past</span></summary><div class="session-detail"><p><b>Grammar</b><br/>Past Simple: was/were; regular and irregular verbs; did/didn’t.</p><p><b>Vocabulary</b><br/>Past activities, weekends, travel and personal experiences.</p><p><b>Listening &amp; pronunciation</b><br/>Identifica qué sucedió, cuándo y dónde en relatos breves.</p><p><b>Speaking challenge</b><br/>Cuenta qué hiciste el fin de semana y formula preguntas sobre experiencias pasadas.</p><div class="session-goal">🎯 Meta: Narrar acontecimientos pasados con estructuras básicas.</div></div></details><details class="session-card"><summary><span class="session-id">06</span><span>Looking Ahead</span></summary><div class="session-detail"><p><b>Grammar</b><br/>Going to; can; should; repaso de estructuras esenciales.</p><p><b>Vocabulary</b><br/>Plans, abilities, advice and goals.</p><p><b>Listening &amp; pronunciation</b><br/>Comprende planes y recomendaciones en diálogos breves.</p><p><b>Speaking challenge</b><br/>Comparte tus planes, habla de tus habilidades y resuelve un reto final.</p><div class="session-goal">🎯 Meta: Integrar la comunicación cotidiana y reconocer tus próximos pasos.</div><div class="outcome">⭐ FINAL CHALLENGE · Integración de aprendizajes y próximos pasos.</div></div></details></div></div><div class="plan-panel" id="panel-intensive"><p class="lead module-intro">Avanza de forma progresiva hacia A2, con más tiempo para practicar estructuras nuevas y comunicarte con confianza.</p><div class="block-intro"><h3>BLOCK 01 · Build your foundations</h3><p>Sesiones 1–2</p></div><div class="session-grid"><details class="session-card"><summary><span class="session-id">01</span><span>All About Me</span></summary><div class="session-detail"><p><b>Grammar</b><br/>Verb to be: affirmative, negative and questions; subject pronouns; a/an; possessive adjectives.</p><p><b>Vocabulary</b><br/>Personal information, jobs, countries, nationalities and family.</p><p><b>Listening &amp; pronunciation</b><br/>Escucha presentaciones breves e identifica nombres, procedencia y ocupaciones.</p><p><b>Speaking challenge</b><br/>Preséntate, formula preguntas personales y comparte información sobre tu familia.</p><div class="session-goal">🎯 Meta: Mantener un primer intercambio de información personal.</div><div class="outcome">⭐ BASELINE · Observación inicial de listening y speaking.</div></div></details><details class="session-card"><summary><span class="session-id">02</span><span>My Everyday Life</span></summary><div class="session-detail"><p><b>Grammar</b><br/>Present Simple; do/does; third-person -s; negatives; frequency adverbs.</p><p><b>Vocabulary</b><br/>Daily routines, time, hobbies and free-time activities.</p><p><b>Listening &amp; pronunciation</b><br/>Identifica horarios y hábitos en conversaciones sobre la vida diaria.</p><p><b>Speaking challenge</b><br/>Describe tu rutina y pregunta por las actividades y preferencias de otra persona.</p><div class="session-goal">🎯 Meta: Hablar de hábitos y formular preguntas cotidianas.</div></div></details></div><div class="block-intro"><h3>BLOCK 02 · Explore everyday English</h3><p>Sesiones 3–5</p></div><div class="session-grid"><details class="session-card"><summary><span class="session-id">03</span><span>What’s Happening?</span></summary><div class="session-detail"><p><b>Grammar</b><br/>Present Continuous: affirmative, negative and questions; Present Simple vs. Present Continuous.</p><p><b>Vocabulary</b><br/>Everyday actions, clothes and activities.</p><p><b>Listening &amp; pronunciation</b><br/>Distingue entre lo que las personas hacen normalmente y lo que hacen en este momento.</p><p><b>Speaking challenge</b><br/>Describe imágenes y conversa sobre actividades habituales y actuales.</p><div class="session-goal">🎯 Meta: Diferenciar rutinas y acciones en progreso.</div></div></details><details class="session-card"><summary><span class="session-id">04</span><span>Around Town</span></summary><div class="session-detail"><p><b>Grammar</b><br/>There is/are; prepositions of place; can/can’t; could for polite requests.</p><p><b>Vocabulary</b><br/>Places in town, transportation, directions and abilities.</p><p><b>Listening &amp; pronunciation</b><br/>Sigue indicaciones y reconoce solicitudes de ayuda en diálogos sencillos.</p><p><b>Speaking challenge</b><br/>Pide indicaciones, explica una ruta y habla de tus habilidades.</p><div class="session-goal">🎯 Meta: Desenvolverte en intercambios básicos en la ciudad.</div><div class="outcome">⭐ PROGRESS CHECK · Seguimiento de avances y ajustes de la ruta.</div></div></details><details class="session-card"><summary><span class="session-id">05</span><span>Food and Shopping</span></summary><div class="session-detail"><p><b>Grammar</b><br/>Countable and uncountable nouns; some/any; much/many; a lot of; would like.</p><p><b>Vocabulary</b><br/>Food, drinks, shopping, money and prices.</p><p><b>Listening &amp; pronunciation</b><br/>Reconoce productos, cantidades y precios en pedidos y conversaciones en tiendas.</p><p><b>Speaking challenge</b><br/>Ordena comida, pregunta precios y realiza una compra simulada.</p><div class="session-goal">🎯 Meta: Interactuar en un restaurante o una tienda.</div></div></details></div><div class="block-intro"><h3>BLOCK 03 · Communicate with confidence</h3><p>Sesiones 6–8</p></div><div class="session-grid"><details class="session-card"><summary><span class="session-id">06</span><span>Talking About the Past</span></summary><div class="session-detail"><p><b>Grammar</b><br/>Past Simple: was/were; regular and irregular verbs; did/didn’t.</p><p><b>Vocabulary</b><br/>Past activities, weekends, travel and personal experiences.</p><p><b>Listening &amp; pronunciation</b><br/>Identifica qué sucedió, cuándo y dónde en relatos breves.</p><p><b>Speaking challenge</b><br/>Cuenta qué hiciste el fin de semana y formula preguntas sobre experiencias pasadas.</p><div class="session-goal">🎯 Meta: Narrar acontecimientos pasados con estructuras básicas.</div></div></details><details class="session-card"><summary><span class="session-id">07</span><span>Making Choices</span></summary><div class="session-detail"><p><b>Grammar</b><br/>Comparatives; superlatives; should; like + -ing.</p><p><b>Vocabulary</b><br/>Travel, products, places and preferences.</p><p><b>Listening &amp; pronunciation</b><br/>Escucha recomendaciones y distingue las ventajas de distintas opciones.</p><p><b>Speaking challenge</b><br/>Compara destinos o productos, explica tus preferencias y da consejos.</p><div class="session-goal">🎯 Meta: Comparar opciones y justificar elecciones sencillas.</div></div></details><details class="session-card"><summary><span class="session-id">08</span><span>Looking Ahead</span></summary><div class="session-detail"><p><b>Grammar</b><br/>Going to; introducción a will; repaso integrado según el progreso.</p><p><b>Vocabulary</b><br/>Plans, goals, weekend activities and travel.</p><p><b>Listening &amp; pronunciation</b><br/>Identifica intenciones y planes en conversaciones sencillas.</p><p><b>Speaking challenge</b><br/>Habla de tus planes futuros y completa un reto de conversación integrador.</p><div class="session-goal">🎯 Meta: Expresar planes y aplicar lo aprendido.</div><div class="outcome">⭐ FINAL CHALLENGE · Integración de aprendizajes y próximos pasos.</div></div></details></div></div><div class="plan-panel" id="panel-continuous" hidden><p class="lead module-intro">Explora una mayor variedad de contenidos A2, practica con más profundidad y gana autonomía en situaciones de la vida real.</p><div class="block-intro"><h3>BLOCK 01 · Build your foundations</h3><p>Sesiones 1–3</p></div><div class="session-grid"><details class="session-card"><summary><span class="session-id">01</span><span>All About Me</span></summary><div class="session-detail"><p><b>Grammar</b><br/>Verb to be: affirmative, negative and questions; subject pronouns; a/an; possessive adjectives.</p><p><b>Vocabulary</b><br/>Personal information, jobs, countries, nationalities and family.</p><p><b>Listening &amp; pronunciation</b><br/>Escucha presentaciones breves e identifica nombres, procedencia y ocupaciones.</p><p><b>Speaking challenge</b><br/>Preséntate, formula preguntas personales y comparte información sobre tu familia.</p><div class="session-goal">🎯 Meta: Mantener un primer intercambio de información personal.</div><div class="outcome">⭐ BASELINE · Observación inicial de listening y speaking.</div></div></details><details class="session-card"><summary><span class="session-id">02</span><span>My Everyday Life</span></summary><div class="session-detail"><p><b>Grammar</b><br/>Present Simple; do/does; third-person -s; negatives; frequency adverbs.</p><p><b>Vocabulary</b><br/>Daily routines, time, hobbies and free-time activities.</p><p><b>Listening &amp; pronunciation</b><br/>Identifica horarios y hábitos en conversaciones sobre la vida diaria.</p><p><b>Speaking challenge</b><br/>Describe tu rutina y pregunta por las actividades y preferencias de otra persona.</p><div class="session-goal">🎯 Meta: Hablar de hábitos y formular preguntas cotidianas.</div></div></details><details class="session-card"><summary><span class="session-id">03</span><span>Life Around Me</span></summary><div class="session-detail"><p><b>Grammar</b><br/>There is/are; this/that/these/those; prepositions of place.</p><p><b>Vocabulary</b><br/>Home, rooms, furniture, places in town and directions.</p><p><b>Listening &amp; pronunciation</b><br/>Sigue una descripción de una casa e indicaciones sencillas.</p><p><b>Speaking challenge</b><br/>Describe tu habitación o barrio y pide indicaciones para llegar a un lugar.</p><div class="session-goal">🎯 Meta: Describir espacios y orientarte en una ciudad.</div></div></details></div><div class="block-intro"><h3>BLOCK 02 · Expand your English</h3><p>Sesiones 4–6</p></div><div class="session-grid"><details class="session-card"><summary><span class="session-id">04</span><span>What’s Happening?</span></summary><div class="session-detail"><p><b>Grammar</b><br/>Present Continuous: affirmative, negative and questions; Present Simple vs. Present Continuous.</p><p><b>Vocabulary</b><br/>Everyday actions, clothes and activities.</p><p><b>Listening &amp; pronunciation</b><br/>Distingue entre lo que las personas hacen normalmente y lo que hacen en este momento.</p><p><b>Speaking challenge</b><br/>Describe imágenes y conversa sobre actividades habituales y actuales.</p><div class="session-goal">🎯 Meta: Diferenciar rutinas y acciones en progreso.</div><div class="outcome">⭐ PROGRESS CHECK · Seguimiento de avances y ajustes de la ruta.</div></div></details><details class="session-card"><summary><span class="session-id">05</span><span>Food and Shopping</span></summary><div class="session-detail"><p><b>Grammar</b><br/>Countable and uncountable nouns; some/any; much/many; a lot of; would like.</p><p><b>Vocabulary</b><br/>Food, drinks, shopping, money and prices.</p><p><b>Listening &amp; pronunciation</b><br/>Reconoce productos, cantidades y precios en pedidos y conversaciones en tiendas.</p><p><b>Speaking challenge</b><br/>Ordena comida, pregunta precios y realiza una compra simulada.</p><div class="session-goal">🎯 Meta: Interactuar en un restaurante o una tienda.</div></div></details><details class="session-card"><summary><span class="session-id">06</span><span>Talking About the Past</span></summary><div class="session-detail"><p><b>Grammar</b><br/>Past Simple: was/were; regular and irregular verbs; did/didn’t.</p><p><b>Vocabulary</b><br/>Past activities, weekends, travel and personal experiences.</p><p><b>Listening &amp; pronunciation</b><br/>Identifica qué sucedió, cuándo y dónde en relatos breves.</p><p><b>Speaking challenge</b><br/>Cuenta qué hiciste el fin de semana y formula preguntas sobre experiencias pasadas.</p><div class="session-goal">🎯 Meta: Narrar acontecimientos pasados con estructuras básicas.</div></div></details></div><div class="block-intro"><h3>BLOCK 03 · Make English part of your life</h3><p>Sesiones 7–10</p></div><div class="session-grid"><details class="session-card"><summary><span class="session-id">07</span><span>Making Choices</span></summary><div class="session-detail"><p><b>Grammar</b><br/>Comparatives; superlatives; too/enough.</p><p><b>Vocabulary</b><br/>Places, products, destinations and personal preferences.</p><p><b>Listening &amp; pronunciation</b><br/>Reconoce comparaciones y opiniones en conversaciones sobre compras y viajes.</p><p><b>Speaking challenge</b><br/>Compara dos opciones y explica cuál prefieres y por qué.</p><div class="session-goal">🎯 Meta: Expresar diferencias, opiniones y preferencias.</div><div class="outcome">⭐ PROGRESS CHECK · Seguimiento de avances y ajustes de la ruta.</div></div></details><details class="session-card"><summary><span class="session-id">08</span><span>Everyday Situations</span></summary><div class="session-detail"><p><b>Grammar</b><br/>Can, could, should, have to; like + -ing; would like to.</p><p><b>Vocabulary</b><br/>Abilities, requests, obligations, everyday problems and interests.</p><p><b>Listening &amp; pronunciation</b><br/>Identifica solicitudes, recomendaciones y obligaciones en situaciones cotidianas.</p><p><b>Speaking challenge</b><br/>Pide ayuda, ofrece consejos y explica lo que puedes o tienes que hacer.</p><div class="session-goal">🎯 Meta: Resolver situaciones habituales con expresiones funcionales.</div></div></details><details class="session-card"><summary><span class="session-id">09</span><span>Plans and Experiences</span></summary><div class="session-detail"><p><b>Grammar</b><br/>Going to; will; introducción al Present Perfect con ever/never, si dominas los tiempos básicos.</p><p><b>Vocabulary</b><br/>Travel, life experiences and personal goals.</p><p><b>Listening &amp; pronunciation</b><br/>Distingue planes e ideas sobre experiencias de vida en diálogos graduados.</p><p><b>Speaking challenge</b><br/>Comparte tus metas y experiencias a través de preguntas guiadas.</p><div class="session-goal">🎯 Meta: Hablar sobre el futuro y explorar expresiones de experiencia.</div></div></details><details class="session-card"><summary><span class="session-id">10</span><span>English in Action</span></summary><div class="session-detail"><p><b>Grammar</b><br/>Repaso integrado de estructuras A1–A2 y contenidos que requieren consolidación.</p><p><b>Vocabulary</b><br/>Functional vocabulary from the program.</p><p><b>Listening &amp; pronunciation</b><br/>Comprende diálogos nuevos, identifica ideas principales y responde preguntas sobre detalles.</p><p><b>Speaking challenge</b><br/>Participa en situaciones simuladas: presentaciones, compras, planes, experiencias y conversaciones cotidianas.</p><div class="session-goal">🎯 Meta: Demostrar avances y definir tu siguiente etapa de aprendizaje.</div><div class="outcome">⭐ FINAL CHALLENGE · Integración de aprendizajes y próximos pasos.</div></div></details></div></div></div></section><section class="mint" id="experiencia"><div class="wrap"><h2 class="section-title">🎧 Así aprenderás</h2><div class="underline"></div><p class="lead">Aprenderás a utilizar el idioma desde el primer día. La conversación será el eje de las actividades y los demás componentes te ayudarán a expresarte con mayor seguridad.</p><div class="small-cards"><div class="card need-card"><h3>Grammar</h3><p>Explicaciones claras, estructuras, ejemplos y actividades de aplicación en contexto.</p></div><div class="card need-card"><h3>Vocabulary</h3><p>Palabras, expresiones y bloques de lenguaje para comunicarte en temas cotidianos.</p></div><div class="card need-card"><h3>Listening</h3><p>Diálogos graduados para comprender ideas generales, detalles y expresiones frecuentes.</p></div><div class="card need-card"><h3>Speak &amp; Connect</h3><p>Conversaciones guiadas, preguntas de seguimiento, role-plays y situaciones cotidianas.</p></div><div class="card need-card"><h3>Pronunciation</h3><p>Acento de palabra, ritmo, contracciones y terminaciones para escuchar y comunicarte con claridad.</p></div><div class="card need-card"><h3>Interactive Learning</h3><p>Main Interactive Resources, Game Zones, Reference Guides, audios y Student Hub para tu práctica y seguimiento.</p></div></div></div></section>
+<section class="white" id="evaluaciones"><div class="wrap"><h2 class="section-title">⭐ Tu progreso</h2><div class="underline"></div><p class="lead">Observaremos la precisión gramatical, comprensión auditiva, uso de vocabulario, pronunciación e interacción oral. Recibirás retroalimentación para reconocer tus fortalezas y seguir mejorando.</p><div class="check-grid"><div class="week"><small>PLAN 01</small><h3>English Foundations</h3><p>Sesión 1: Línea de base.<br/>Seguimiento durante las sesiones.<br/>Sesión 6: Final Challenge.</p></div><div class="week"><small>PLAN 02</small><h3>Road to A2</h3><p>Sesión 1: Línea de base.<br/>Sesión 4: Progress Check.<br/>Sesión 8: Final Challenge.</p></div><div class="week"><small>PLAN 03</small><h3>English for Real Life</h3><p>Sesión 1: Línea de base.<br/>Sesiones 4 y 7: Progress Checks.<br/>Sesión 10: Final Communicative Challenge.</p></div></div><div class="callout"><h3>¿Qué podrás demostrar?</h3><p>Se buscará que puedas presentarte, hablar de tus rutinas, describir personas, lugares y acciones, entender diálogos breves, expresar preferencias y desenvolverte con mayor seguridad en intercambios cotidianos. La profundidad alcanzada dependerá de la ruta, tu ritmo y la práctica entre sesiones; este primer ciclo es una etapa hacia A2, no una certificación ni una garantía de dominio completo.</p></div></div></section>
+<section class="sky" id="inversion"><div class="wrap"><h2 class="section-title">💛 Tu inversión</h2><div class="underline"></div><p class="lead">Los paquetes incluyen las sesiones en vivo, recursos personalizados, actividades de práctica y seguimiento de tu aprendizaje.</p><div class="price-grid"><div class="price-box"><h3>English Foundations</h3><strong>S/ 250</strong><p>6 sesiones de 75 min<br/>7 h 30 min cronológicas</p><div class="info-row"><span>Seguimiento</span><strong>Seguimiento + cierre</strong></div><div class="info-row"><span>Duración estimada*</span><strong>3 semanas</strong></div><div class="info-row"><span>Recursos personalizados</span><strong>Incluidos</strong></div><button type="button" class="link-button" style="border:0;color:var(--navy)" onclick="chooseProgram('essential')">Elegir este programa</button></div><div class="price-box"><h3>Road to A2</h3><strong>S/ 300</strong><p>8 sesiones de 75 min<br/>10 h cronológicas</p><div class="info-row"><span>Seguimiento</span><strong>1 check + cierre</strong></div><div class="info-row"><span>Duración estimada*</span><strong>4 semanas</strong></div><div class="info-row"><span>Recursos personalizados</span><strong>Incluidos</strong></div><button type="button" class="link-button" style="border:0;color:var(--navy)" onclick="chooseProgram('intensive')">Elegir este programa</button></div><div class="price-box featured"><h3>English for Real Life</h3><strong>S/ 350</strong><p>10 sesiones de 75 min<br/>12 h 30 min cronológicas</p><div class="info-row"><span>Seguimiento</span><strong>2 checks + cierre</strong></div><div class="info-row"><span>Duración estimada*</span><strong>5 semanas</strong></div><div class="info-row"><span>Recursos personalizados</span><strong>Incluidos</strong></div><button type="button" class="link-button" style="border:0;color:var(--navy)" onclick="chooseProgram('continuous')">Elegir este programa</button></div></div><p class="lead">* Frecuencia referencial de dos sesiones por semana. Coordinaremos las fechas de inicio según tu disponibilidad.</p></div></section><section class="white" id="contacto"><div class="wrap"><div class="cta"><h2>¿Lista para comenzar?</h2><p>Priscila, elige el plan que mejor se adapte a tus objetivos y horarios. Coordinaremos el inicio de tus clases y ajustaremos los recursos a tu proceso de aprendizaje.</p><a class="link-button" href="#inversion">Revisar alternativas ↑</a><div id="selection" class="callout" hidden style="text-align:left"><h3>Tu programa seleccionado</h3><p id="chosenText"></p><button type="button" class="payment-copy" id="copyChoice">Copiar mi elección</button><p id="copyStatus" aria-live="polite"></p><textarea id="manualCopy" aria-label="Mensaje para coordinar" readonly hidden style="width:100%;padding:10px;border:1px solid var(--line);border-radius:10px;font:inherit;min-height:60px"></textarea></div></div></div></section><footer class="footer"><strong>English with Mr. Rengifo</strong><p>Road to A2 · General English<br/>Prepared for Priscila Díaz</p></footer><script>const plans=['essential','intensive','continuous'];function progress(){const el=document.getElementById('scrollProgress'),max=document.documentElement.scrollHeight-innerHeight;el.style.width=(max>0?Math.min(100,scrollY/max*100):0)+'%'}addEventListener('scroll',progress,{passive:true});addEventListener('resize',progress);function selectPlan(plan){if(!plans.includes(plan))return;for(const p of plans){const active=p===plan;document.getElementById('panel-'+p).hidden=!active;const b=document.getElementById('choice-'+p);b.classList.toggle('selected',active);b.setAttribute('aria-pressed',String(active))}progress()}document.querySelectorAll('.session-card').forEach(card=>card.addEventListener('toggle',()=>{if(card.open)card.closest('.plan-panel').querySelectorAll('.session-card[open]').forEach(other=>{if(other!==card)other.open=false});progress()}));progress();
+const choiceData={"essential": {"name": "English Foundations", "n": 6, "price": 250}, "intensive": {"name": "Road to A2", "n": 8, "price": 300}, "continuous": {"name": "English for Real Life", "n": 10, "price": 350}};let chosenProgram=null;function chooseProgram(id){chosenProgram=choiceData[id];document.getElementById('selection').hidden=false;document.getElementById('chosenText').textContent=`${chosenProgram.name} · ${chosenProgram.n} sesiones de 75 min · S/ ${chosenProgram.price}`;document.getElementById('copyStatus').textContent='';document.getElementById('manualCopy').hidden=true;document.getElementById('contacto').scrollIntoView({behavior:'smooth'});progress()}
+document.getElementById('copyChoice').addEventListener('click',async()=>{if(!chosenProgram)return;const msg=`Hola, Martín. Me interesa el programa ${chosenProgram.name} de ${chosenProgram.n} sesiones de 75 minutos (S/ ${chosenProgram.price}). Quisiera coordinar el inicio de las clases.`;const status=document.getElementById('copyStatus'),manual=document.getElementById('manualCopy');try{await navigator.clipboard.writeText(msg);status.textContent='Mensaje copiado. Puedes enviárselo a tu profesor.'}catch{manual.hidden=false;manual.value=msg;manual.focus();manual.select();status.textContent='Copia el mensaje seleccionado para compartirlo.'}});</script></body></html>
